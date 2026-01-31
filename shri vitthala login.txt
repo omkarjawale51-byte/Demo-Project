@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title> Login form</title>
+</head>
+<body>
+
+    <div class="login-container">
+     
+      <h2>Login shri vitthala</h2>
+
+    <form action="login.php" method="POST"> 
+
+        <input type="text" id="username"  placeholder="username"> 
+         <input type="text" id="password"  placeholder="password">
+         
+         <button > Login</button></a>
+                    
+          <footer> Shrivitthala@10001gmail.com</footer>
+
+
+        </form>
+    </div>
+
+</body>
+</html>     
+
+
+
+
+
+      *css code *
+
+
+
+
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 650px; 
+     background: #ceeff3;;
+
+}
+
+.login-container{
+
+      border: 2px solid lightgrey;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      background:rgba(252, 254, 254, 0.663);
+      height: 400px;
+      width: 600px;
+      border-radius:10px;
+      margin-top: 50px;
+    
+
+
+
+}
+
+
+h2{
+
+    align-self: center ;
+    color: rgb(252, 132, 4);
+    
+    margin-left: 200px;
+    margin-top: 50px;
+    
+        
+}
+
+
+#username{
+
+     align-self: center;
+    margin-left: 150px;
+    margin-top: 60px;
+    height: 20px;
+    width: 300px;
+   background-color: rgba(187, 239, 234, 0.663);
+       border-radius: 10px;
+       text-align: center;
+
+
+}
+
+#password{ 
+
+     align-self: center;
+    margin-left: 150px;
+    margin-top: 30px;
+    height: 20px;
+    width: 300px;
+    background-color: rgba(187, 239, 234, 0.663);
+    border-radius: 10px;
+    text-align: center;
+}
+    
+
+button{
+
+    
+     align-self: center;
+    margin-left: 215px;
+    margin-top: 60px;
+    height: 30px;
+    width: 170px;
+   background-color:rgb(99, 215, 36);
+   border-radius: 10px;
+
+    
+}
+
+footer{
+
+    font-family: math;
+    font-style: italic;
+    font-size: small;
+    margin-left: 420px;
+    margin-top: 50px;
+    color: rgb(219, 24, 24);
+
+}
+
+checkbox{
+
+    margin-bottom: 50px;
+}
